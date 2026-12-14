@@ -1,7 +1,7 @@
 url: https://analytics.yoorie.com/matomo.js
-status: up
-code: 200
-responseTime: 430
-lastUpdated: 2026-12-13T09:50:22.666Z
+status: down
+code: 403
+responseTime: 113
+lastUpdated: 2026-12-14T10:19:31.879Z
 startTime: 2026-10-17T12:59:43.663Z
 generator: Upptime <https://github.com/upptime/upptime>
